@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HireMe | Resume CV</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" hidden />
+  <div class="page-shell">
+    <header class="page-header">
+      <div class="brand">
+        <span class="brand-mark">H</span>
+        <div>
+          <p class="eyebrow">HireMe</p>
+          <h1>Resume</h1>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#hero">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <label for="theme-toggle" class="theme-switch" aria-label="Toggle theme">
+        <span class="theme-ball"></span>
+      </label>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="hero-copy">
+          <span class="eyebrow">Creative Lead &amp; Designer</span>
+          <h2>Designing memorable digital experiences that help brands stand out.</h2>
+          <p>Specializing in product strategy, brand storytelling, and modern interface design for startups and growing teams.</p>
+          <div class="hero-meta">
+            <div>
+              <strong>6 Month</strong>
+              <span>Years experience</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>Projects shipped</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-ring">
+            <div class="profile-image" aria-label="Profile image">
+              <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="profileTitle">
+                <title id="profileTitle">Profile illustration</title>
+                <defs>
+                  <linearGradient id="profileGradient" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#5fa6ff" />
+                    <stop offset="100%" stop-color="#9872ff" />
+                  </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" fill="url(#profileGradient)" />
+                <circle cx="80" cy="74" r="30" fill="#f8fafc" />
+                <path d="M50 132c0-18 15-32 30-32s30 14 30 32" fill="#f8fafc" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section-block">
+        <div class="section-heading">
+          <span class="eyebrow">Career Timeline</span>
+          <h3>Professional Experience</h3>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2025 - Present</span>
+            <div>
+              <h4>Web Developer</h4>
+              <p>Make a responsive websites.</p>
+              <ul>
+                <li>Scaled design system for responsive B2B experiences</li>
+                <li>Introduced data-driven research workflows</li>
+              </ul>
+            </div>
+          </article>
+          
+        </div>
+      </section>
+
+      <section id="skills" class="section-block skills-section">
+        <div class="section-heading">
+          <span class="eyebrow">Core Competencies</span>
+          <h3>Skills &amp; Technologies</h3>
+        </div>
+        <div class="skills-grid">
+        
+          <div class="skill-card">
+            <div class="skill-icon">WD</div>
+            <h4>Web Development</h4>
+            <div class="progress-bar"><span style="width: 70%;"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section-block portfolio-section">
+        <div class="section-heading">
+          <span class="eyebrow">Featured Work</span>
+          <h3>Portfolio Gallery</h3>
+        </div>
+        <div class="portfolio-filter">
+          <input type="radio" name="portfolio-filter" id="show-all" checked hidden />
+          <input type="radio" name="portfolio-filter" id="show-web" hidden />
+          <input type="radio" name="portfolio-filter" id="show-brand" hidden />
+          <input type="radio" name="portfolio-filter" id="show-ui" hidden />
+          <div class="filter-buttons">
+            <label for="show-all">All</label>
+            <label for="show-web">Web</label>
+          </div>
+          <div class="portfolio-grid">
+            <article class="portfolio-card all web">
+              <span class="portfolio-label">Web</span>
+              <h4>Product Landing Page</h4>
+              <p>Minimal layout and modern micro-interactions for a SaaS launch.</p>
+            </article>
+           
+            <article class="portfolio-card all web ui">
+              <span class="portfolio-label">Web</span>
+              <h4>Interactive Portfolio Site</h4>
+              <p>A polished portfolio site with smooth transitions and content focus.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-block contact-section">
+        <div class="section-heading">
+          <span class="eyebrow">Let’s Connect</span>
+          <h3>Interested in working together?</h3>
+        </div>
+        <p>Available for web developing and full-time opportunities. Reach out for collaboration, consulting, or new product challenges.</p>
+        <a href="mailto:hello@hireme.com" class="cta-button">Email me</a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
